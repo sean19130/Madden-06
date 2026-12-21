@@ -1,0 +1,142 @@
+# Madden 27 (2006 Edition) v1.0
+
+**A modern football experience built on the classic Madden NFL 06 for PlayStation 2.**
+
+Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated rosters, HD visuals, refreshed presentation and improvements to gameplay and Franchise mode, while preserving the classic PS2 experience.
+
+## What's new
+
+### Rosters and Franchise
+- Updated 2026 NFL roster and coaching staffs.
+- Revised equipment and player body proportions.
+- HD player and coach portraits + uniform and stadium packs ported from Madden 09 & 12 Deluxe.
+- Updated player overall rating formulas.
+- Revised roster requirements and simulation pacing.
+- Expanded player position and attribute editing.
+- Direct NCAA 06 / NEXT draft imports.
+- Updated Super Bowl venue rotation.
+
+### Gameplay and presentation
+- Adjusted kick meter accuracy timing.
+- Updated team names, cities and branding.
+- Refreshed main menu video, soundtrack, menus and loading screens.
+- HD portraits, interface textures and broadcast graphics.
+
+## Downloads
+
+Get the four release files from the [GitHub Releases page](https://github.com/sean19130/Madden-06/releases).
+
+| Download | Description |
+| --- | --- |
+| Delta Patcher | Windows utility for applying the xdelta patch |
+| Madden 27 (2006 Edition) `.xdelta` | Game modification patch |
+| Roster memory card `.ps2` | Updated roster save for PCSX2 |
+| HD texture pack `.zip` | PCSX2 replacement textures |
+
+<!-- Update asset filenames and links after uploading. If Delta Patcher is not redistributed, link to its official releases instead. -->
+
+## Installation
+
+### 1. Requirements
+
+- Your own clean USA copy of Madden NFL 06 (SLUS-21213) in ISO format, matching the required patch source.
+- [PCSX2](https://pcsx2.net/) with a compatible PS2 BIOS obtained from your own console.
+- The four release downloads above.
+- Sufficient free storage to retain the original ISO and an additional patched copy, plus the extracted textures.
+
+**Required original ISO SHA-256:** To be confirmed before release.
+
+### 2. Apply the game patch
+
+1. Make a separate copy of your clean ISO. Keep your original ISO untouched.
+2. Open Delta Patcher.
+3. In **Original file**, select the ISO copy.
+4. In **XDelta patch**, select the downloaded Madden 27 (2006 Edition) `.xdelta` file.
+5. Click **Apply patch**. Keep checksum verification enabled if offered.
+6. After a successful patch, rename the patched ISO `Madden 27 (2006 Edition).iso` if desired.
+7. Add the folder containing your patched ISO to PCSX2's game library.
+
+If the patch fails, confirm your original ISO matches the required source. Do not apply the patch twice or force a checksum mismatch.
+
+### 3. Install the roster memory card
+
+1. Close any running game in PCSX2.
+2. Open **Settings > Memory Cards** and browse to the memory card directory.
+3. Copy the supplied `.ps2` file into that directory without overwriting your existing cards.
+4. Select the supplied card for Slot 1.
+5. Launch Madden 27 (2006 Edition) and load the included roster through the game's load menu if it does not load automatically.
+6. Start a new Franchise using the updated roster for the intended experience.
+
+Back up your own saves before changing memory cards. Existing Franchise saves do not automatically inherit all roster and database changes.
+
+### 4. Install the HD texture pack
+
+1. Extract the texture ZIP, preserving its folder structure.
+2. Open PCSX2's data directory (Tools > Open Data Directory), or locate the configured textures directory.
+3. Place the replacement files under `textures/SLUS-21213/replacements/`. Avoid creating an extra nested `SLUS-21213` or `replacements` folder.
+4. In PCSX2, right-click Madden 27 (2006 Edition) and open **Properties > Graphics > Texture Replacement** (labels may vary by version).
+5. Enable **Load Textures**. Use a hardware renderer and disable texture dumping unless you are making your own pack.
+6. Boot or restart the game to check the updated textures.
+
+Example folder layout:
+
+```text
+PCSX2 data directory/
+├── memcards/
+│   └── Madden 06 - December.ps2
+└── textures/
+    └── SLUS-21213/
+        └── replacements/
+            └── [supplied texture folders and PNG files]
+```
+
+## Recommended emulator settings
+
+- Use a recent compatible PCSX2 build and a hardware renderer.
+- Enable texture replacements.
+- Increase internal resolution to suit your hardware; lower it if performance suffers.
+- Begin with default game settings and avoid stacking unrelated patches or old cheat files.
+
+<!-- Add tested renderer, resolution, deinterlacing, and any required PNACH instructions here once verified on the final release. -->
+
+## Troubleshooting
+
+| Problem | What to check |
+| --- | --- |
+| xdelta fails | Clean source ISO, correct region/revision, matching checksum |
+| HD textures are missing | Game serial, replacement folder nesting, hardware renderer, Load Textures enabled |
+| Roster is not updated | Correct memory card in Slot 1; load roster in game |
+| Franchise uses old data | Start a new Franchise with the updated roster |
+| Game freezes or crashes | Test a clean patched ISO, disable unrelated cheats and old replacement packs, report exact steps |
+
+## Known limitations
+
+- This is a community mod of an older game, not a new official Madden release.
+- Some historical and alternate uniform textures may retain original artwork.
+- Long-term Franchise stability, all kick types, and every alternate texture have not been exhaustively verified.
+- The separate Customizer is not included in this release.
+
+## Support and feedback
+
+Report bugs through [GitHub Issues](https://github.com/sean19130/Madden-06/issues). Include your PCSX2 version, game mode, steps to reproduce the issue and screenshots if possible. Do not upload your original ISO, BIOS or personal save data to an issue.
+
+## Credits
+
+- **Sean McM (Discord: `@SeanieMac007`)** — project development and integration.
+- **Mr. Alex** — Stadiums, Uniforms, Texture Mods.
+- **Joshua Blackstone** — Roster Building Blueprint.
+- **Antdroid, JDHalfrack & NCAA/Madden Next Team** — DB Editor & textures.
+- **Roger Jinx** — Roster and Portraits.
+- **FI/FF Modders** — Information contributing towards database editing.
+- **PCSX2 team** — PlayStation 2 emulator and texture replacement support.
+- [Marco Calautti / Delta Patcher contributors](https://github.com/marco-calautti/DeltaPatcher) — patching utility.
+
+## Disclaimer
+
+Madden 27 (2006 Edition) is an unofficial fan-made modification and is not affiliated with or endorsed by Electronic Arts, EA Sports, the NFL or their partners. All third-party trademarks and assets remain the property of their respective owners. No original game ISO or PS2 BIOS is provided. Users must supply their own legitimate game copy.
+
+## Useful links
+
+- [PCSX2](https://pcsx2.net/)
+- [PCSX2 memory card documentation](https://pcsx2.net/docs/configuration/memcards/)
+- [Official Delta Patcher project](https://github.com/marco-calautti/DeltaPatcher)
