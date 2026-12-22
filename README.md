@@ -4,34 +4,38 @@
 
 Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated rosters, HD visuals, refreshed presentation and improvements to gameplay and Franchise mode, while preserving the classic PS2 experience.
 
-## What's new
+## What's New
 
-### Rosters and Franchise
-- Updated 2026 NFL roster and coaching staffs.
-- Revised equipment and player body proportions.
-- HD player and coach portraits + uniform and stadium packs ported from Madden 09 & 12 Deluxe.
-- Updated player overall rating formulas.
-- Revised roster requirements and simulation pacing.
-- Expanded player position and attribute editing.
-- Direct NCAA 06 / NEXT draft imports.
-- Updated Super Bowl venue rotation.
+### Madden 27 (2006 Version)
 
-### Gameplay and presentation
-- Adjusted kick meter accuracy timing.
-- Updated team names, cities and branding.
-- Refreshed main menu video, soundtrack, menus and loading screens.
-- HD portraits, interface textures and broadcast graphics.
+- Updated Rosters & Coaches
+- Updated & Revamped Menu Video
+- Direct NCAA Next Draft Import
+- Player Appearance Editing Unlocked
+- Player Attribute Editing Unlocked
+- Player Position Editing Unlocked
+- Improved Draft Position Distribution
+- Player Portraits
+- Updated Stadiums
+- Updated Uniforms
+- Updated Loading Screen Players & Stats
+- Improved Franchise Sim Stat Logic
+- Improved Kick Meter Speed
+- Removed QB Vision for Human & CPU
+- Blended Tony Bruno Clips from 2005-2007
+- Revised Body Size Proportions
 
 ## Downloads
 
-Get the four release files from the [GitHub Releases page](https://github.com/sean19130/Madden-06/releases).
+Get the release files from the [GitHub Releases page](https://github.com/sean19130/Madden-06/releases).
 
 | Download | Description |
 | --- | --- |
 | Delta Patcher | Windows utility for applying the xdelta patch |
 | Madden 27 (2006 Edition) `.xdelta` | Game modification patch |
 | Roster memory card `.ps2` | Updated roster save for PCSX2 |
-| HD texture pack `.zip` | PCSX2 replacement textures |
+| Full texture pack `.zip` | Complete PCSX2 replacement textures |
+| Portraits Only `.zip` | Standalone updated player portrait pack |
 
 <!-- Update asset filenames and links after uploading. If Delta Patcher is not redistributed, link to its official releases instead. -->
 
@@ -41,7 +45,7 @@ Get the four release files from the [GitHub Releases page](https://github.com/se
 
 - Your own clean USA copy of Madden NFL 06 (SLUS-21213) in ISO format, matching the required patch source.
 - [PCSX2](https://pcsx2.net/) with a compatible PS2 BIOS obtained from your own console.
-- The four release downloads above.
+- Delta Patcher, the xdelta patch, the roster memory card, and your preferred texture pack (full or portraits only).
 - Sufficient free storage to retain the original ISO and an additional patched copy, plus the extracted textures.
 
 **Required original ISO SHA-256:** To be confirmed before release.
