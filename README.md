@@ -31,13 +31,26 @@ Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated r
 
 Get the release files from the [GitHub Releases page](https://github.com/sean19130/Madden-06/releases).
 
+### Initial release — v1.0
+
+The initial release contains all four files needed to set up the mod.
+
 | Download | Description |
 | --- | --- |
 | Delta Patcher | Windows utility for applying the xdelta patch |
 | Madden 27 (2006 Edition) `.xdelta` | Game modification patch |
+| Full texture pack `.zip` | Complete PCSX2 replacement textures, including player portraits |
 | Roster memory card `.ps2` | Updated roster save for PCSX2 |
-| Full texture pack `.zip` | Complete PCSX2 replacement textures |
-| Portraits Only `.zip` | Standalone updated player portrait pack |
+
+### Future updates — v1.1 and later
+
+| Download | Description |
+| --- | --- |
+| Updated roster memory card `.ps2` | Latest roster update |
+| Updated player portrait pack `.zip` | Matching portraits for the updated roster |
+| Updated `.xdelta` (only when needed) | Included only when the game ISO has changed |
+
+Returning players should retain their existing patched ISO and full texture pack. For roster-only updates, install the new memory card and matching portrait pack; there is no need to repatch the ISO or download the full texture pack again. Back up existing saves and textures before updating. If an updated xdelta is included, follow the release-specific patching instructions.
 
 <!-- Update asset filenames and links after uploading. If Delta Patcher is not redistributed, link to its official releases instead. -->
 
@@ -47,7 +60,7 @@ Get the release files from the [GitHub Releases page](https://github.com/sean191
 
 - Your own clean USA copy of Madden NFL 06 (SLUS-21213) in ISO format, matching the required patch source.
 - [PCSX2](https://pcsx2.net/) with a compatible PS2 BIOS obtained from your own console.
-- Delta Patcher, the xdelta patch, the roster memory card, and your preferred texture pack (full or portraits only).
+- For initial installation: Delta Patcher, the xdelta patch, the roster memory card, and the full texture pack.
 - Sufficient free storage to retain the original ISO and an additional patched copy, plus the extracted textures.
 
 **Required original ISO SHA-256:** To be confirmed before release.
