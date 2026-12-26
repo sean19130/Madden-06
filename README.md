@@ -9,6 +9,8 @@ Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated r
 ### Madden 27 (2006 Version)
 
 - Updated Rosters & Coaches
+- Modern 18-Week Regular Season (17 Games per Team, 1 Bye Week)
+- Modern 14-Team Playoff Format (7 Teams per Conference)
 - Updated & Revamped Menu Video
 - Direct NCAA Next Draft Import
 - Player Appearance Editing Unlocked
