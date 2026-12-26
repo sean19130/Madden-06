@@ -23,7 +23,7 @@ Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated r
 - Updated Loading Screen Players & Stats
 - Improved Franchise Sim Stat Logic
 - Improved Kick Meter Speed
-- Removed QB Vision for Human & CPU
+- QB Vision Disabled for CPU (Optional for Human Players)
 - Blended Tony Bruno Clips from 2005-2007
 - Revised Body Size Proportions
 
