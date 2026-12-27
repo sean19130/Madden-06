@@ -33,13 +33,14 @@ Get the release files from the [GitHub Releases page](https://github.com/sean191
 
 ### Initial release — v1.0
 
-The initial release contains all four files needed to set up the mod.
+The initial release contains five downloads needed to set up the mod. The player portraits are packaged separately from the main texture pack.
 
 | Download | Description |
 | --- | --- |
 | Delta Patcher | Windows utility for applying the xdelta patch |
 | Madden 27 (2006 Edition) `.xdelta` | Game modification patch |
-| Full texture pack `.zip` | Complete PCSX2 replacement textures, including player portraits |
+| HD texture pack | PCSX2 replacement textures for uniforms, stadiums, menus and presentation |
+| Player portrait pack (Put into replacements folder) | Matching player portraits, supplied separately |
 | Roster memory card `.ps2` | Updated roster save for PCSX2 |
 
 ### Future updates — v1.1 and later
@@ -47,7 +48,7 @@ The initial release contains all four files needed to set up the mod.
 | Download | Description |
 | --- | --- |
 | Updated roster memory card `.ps2` | Latest roster update |
-| Updated player portrait pack `.zip` | Matching portraits for the updated roster |
+| Updated player portrait pack (Put into replacements folder) | Matching portraits for the updated roster |
 | Updated `.xdelta` (only when needed) | Included only when the game ISO has changed |
 
 Returning players should retain their existing patched ISO and full texture pack. For roster-only updates, install the new memory card and matching portrait pack; there is no need to repatch the ISO or download the full texture pack again. Back up existing saves and textures before updating. If an updated xdelta is included, follow the release-specific patching instructions.
@@ -60,7 +61,8 @@ Returning players should retain their existing patched ISO and full texture pack
 
 - Your own clean USA copy of Madden NFL 06 (SLUS-21213) in ISO format, matching the required patch source.
 - [PCSX2](https://pcsx2.net/) with a compatible PS2 BIOS obtained from your own console.
-- For initial installation: Delta Patcher, the xdelta patch, the roster memory card, and the full texture pack.
+- For initial installation: Delta Patcher, the xdelta patch, the roster memory card, the HD texture pack and the separate player portrait pack.
+- [7-Zip](https://www.7-zip.org/) or another compatible archive extractor.
 - Sufficient free storage to retain the original ISO and an additional patched copy, plus the extracted textures.
 
 **Required original ISO SHA-256:** To be confirmed before release.
@@ -88,14 +90,17 @@ If the patch fails, confirm your original ISO matches the required source. Do no
 
 Back up your own saves before changing memory cards. Existing Franchise saves do not automatically inherit all roster and database changes.
 
-### 4. Install the HD texture pack
+### 4. Install the HD texture pack and player portraits
 
-1. Extract the texture ZIP, preserving its folder structure.
+1. Extract the HD texture archive using 7-Zip or a compatible extractor, preserving its folder structure.
 2. Open PCSX2's data directory (Tools > Open Data Directory), or locate the configured textures directory.
 3. Place the replacement files under `textures/SLUS-21213/replacements/`. Avoid creating an extra nested `SLUS-21213` or `replacements` folder.
-4. In PCSX2, right-click Madden 27 (2006 Edition) and open **Properties > Graphics > Texture Replacement** (labels may vary by version).
-5. Enable **Load Textures**. Use a hardware renderer and disable texture dumping unless you are making your own pack.
-6. Boot or restart the game to check the updated textures.
+4. Extract the separate player portrait pack. Place the supplied `Portraits` folder directly inside `textures/SLUS-21213/replacements/`, preserving its contents and folder structure. Do not put the archive itself into the replacements folder.
+5. In PCSX2, right-click Madden 27 (2006 Edition) and open **Properties > Graphics > Texture Replacement** (labels may vary by version).
+6. Enable **Load Textures**. Use a hardware renderer and disable texture dumping unless you are making your own pack.
+7. Boot or restart the game to check the updated textures.
+
+For future roster updates, back up the old `Portraits` folder outside the replacements directory, then install the new matching `Portraits` folder in its place. Keep the other texture folders intact.
 
 Example folder layout:
 
@@ -106,7 +111,8 @@ PCSX2 data directory/
 └── textures/
     └── SLUS-21213/
         └── replacements/
-            └── [supplied texture folders and PNG files]
+            ├── Portraits/
+            └── [other supplied texture folders and PNG files]
 ```
 
 ## Recommended emulator settings
