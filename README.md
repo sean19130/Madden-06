@@ -65,7 +65,25 @@ Returning players should retain their existing patched ISO and full texture pack
 - [7-Zip](https://www.7-zip.org/) or another compatible archive extractor.
 - Sufficient free storage to retain the original ISO and an additional patched copy, plus the extracted textures.
 
-**Required original ISO SHA-256:** To be confirmed before release.
+**Required original ISO SHA-256 (Madden NFL 06 USA, SLUS-21213):**
+
+```text
+B5480CC101AA4E81DCF00CD3547B93823A809D42D45394159127B497EE85690D
+```
+
+**Patched ISO SHA-256 (Madden 27 (2006 Edition) v1.0):**
+
+```text
+6B134B3325573F2E499E7309B276CE4E180B379D7E6D66D98E231E1B42F61FC4
+```
+
+On Windows, use PowerShell to verify the ISO before and after patching:
+
+```powershell
+Get-FileHash "C:\Path\To\YourGame.iso" -Algorithm SHA256
+```
+
+Compare the original ISO against the first checksum and the patched ISO against the second. SHA-256 values are case-insensitive.
 
 ### 2. Apply the game patch
 
