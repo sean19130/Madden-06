@@ -147,7 +147,7 @@ Report bugs through [GitHub Issues](https://github.com/sean19130/Madden-06/issue
 
 ## Credits
 
-- **Mr. Alex** — Stadiums, Uniforms, Texture Mods.
+- **Mr. Alex** — Stadiums, Uniforms, Texture Mods, Gameplay patches
 - **Joshua Blackstone** — Roster Building Blueprint.
 - **Antdroid, JDHalfrack & NCAA/Madden Next Team** — DB Editor & textures.
 - **Roger Jinx** — Roster and Portraits.
