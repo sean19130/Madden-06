@@ -147,7 +147,6 @@ Report bugs through [GitHub Issues](https://github.com/sean19130/Madden-06/issue
 
 ## Credits
 
-- **Sean McM (Discord: `@SeanieMac007`)** — project development and integration.
 - **Mr. Alex** — Stadiums, Uniforms, Texture Mods.
 - **Joshua Blackstone** — Roster Building Blueprint.
 - **Antdroid, JDHalfrack & NCAA/Madden Next Team** — DB Editor & textures.
