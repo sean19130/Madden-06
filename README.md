@@ -10,7 +10,6 @@ Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated r
 | --- | --- |
 | Madden 27 (2006 Edition) | Modern NFL rosters, portraits and presentation |
 | Historical Collection | Historical rosters and draft classes (1987–2026) |
-| Historical Stadiums & Fields | Optional classic stadium branding, fields and endzones (in development) |
 
 Install the base mod first, then choose the roster collection you want to play.
 
@@ -49,7 +48,7 @@ Explore 40 years of NFL history with historical rosters and draft classes conver
 | Historical rosters (1987–2026) | Choose a historical season to play |
 | Historical draft classes (1987–2026) | Import historical rookie classes during Franchise mode |
 
-Historical player portrait packs are not included. Historical stadium, field and endzone packs are in development and are not part of this collection.
+Historical player portrait packs are not included.
 
 **Switching to historical rosters:** Back up your modern memory card and Portraits folder. Install the desired historical roster save on a separate compatible memory card, load it in-game and start a new Franchise. Import the desired historical draft class at the game's draft-class import prompt. Move the modern replacement `Portraits` folder outside the replacements directory to avoid mismatched custom portraits. The base patched ISO and general HD textures can remain installed; historical rosters do not require repatching the ISO. Modern schedule, playoff, team branding and other base-mod features may remain in effect.
 
