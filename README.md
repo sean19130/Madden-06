@@ -14,34 +14,11 @@ Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated r
 
 Install the base mod first, then choose the roster collection you want to play.
 
-## What's New
-
-### Madden 27 (2006 Version)
-
-- Updated Rosters & Coaches
-- Modern 18-Week Regular Season (17 Games per Team, 1 Bye Week)
-- Modern 14-Team Playoff Format (7 Teams per Conference)
-- Updated & Revamped Menu Video
-- Direct NCAA Next Draft Import
-- Player Appearance Editing Unlocked
-- Player Attribute Editing Unlocked
-- Player Position Editing Unlocked
-- Improved Draft Position Distribution
-- Player Portraits
-- Updated Stadiums
-- Updated Uniforms
-- Updated Loading Screen Players & Stats
-- Improved Franchise Sim Stat Logic
-- Improved Kick Meter Speed
-- QB Vision Disabled for CPU (Optional for Human Players)
-- Best of Tony Bruno Show (Merged clips from 2005-2007)
-- Revised Body Size Proportions
-
 ## Downloads
 
 Get the release files from the [GitHub Releases page](https://github.com/sean19130/Madden-06/releases).
 
-### Initial release — v1.0
+### Essentials v1.0
 
 The initial release contains five downloads needed to set up the mod. The player portraits are packaged separately from the main texture pack.
 
@@ -53,7 +30,7 @@ The initial release contains five downloads needed to set up the mod. The player
 | Player portrait pack (Put into replacements folder) | Matching player portraits, supplied separately |
 | Roster memory card `.ps2` | Updated roster save for PCSX2 |
 
-### Future updates — v1.1 and later
+### Monthly Roster Updates
 
 | Download | Description |
 | --- | --- |
@@ -79,6 +56,29 @@ Historical player portrait packs are not included. Historical stadium, field and
 To return to the modern experience, restore your modern memory card and matching player portrait pack.
 
 <!-- Update asset filenames and links after uploading. If Delta Patcher is not redistributed, link to its official releases instead. -->
+
+## What's New
+
+### Madden 27 (2006 Version)
+
+- Updated Rosters & Coaches
+- Modern 18-Week Regular Season (17 Games per Team, 1 Bye Week)
+- Modern 14-Team Playoff Format (7 Teams per Conference)
+- Updated & Revamped Menu Video
+- Direct NCAA Next Draft Import
+- Player Appearance Editing Unlocked
+- Player Attribute Editing Unlocked
+- Player Position Editing Unlocked
+- Improved Draft Position Distribution
+- Player Portraits
+- Updated Stadiums
+- Updated Uniforms
+- Updated Loading Screen Players & Stats
+- Improved Franchise Sim Stat Logic
+- Improved Kick Meter Speed
+- QB Vision Disabled for CPU (Optional for Human Players)
+- Best of Tony Bruno Show (Merged clips from 2005-2007)
+- Revised Body Size Proportions
 
 ## Installation
 
