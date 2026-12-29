@@ -2,7 +2,17 @@
 
 **A modern football experience built on the classic Madden NFL 06 for PlayStation 2.**
 
-Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated rosters, HD visuals, refreshed presentation and improvements to gameplay and Franchise mode, while preserving the classic PS2 experience.
+Madden 27 (2006 Edition) brings the 2026 NFL season to Madden 06, with updated rosters, HD visuals, refreshed presentation and improvements to gameplay and Franchise mode, while preserving the classic PS2 experience. The optional Historical Collection also lets you revisit NFL seasons and drafts from 1987 through 2026.
+
+## Choose Your Football Era
+
+| Collection | Description |
+| --- | --- |
+| Madden 27 (2006 Edition) | Modern NFL rosters, portraits and presentation |
+| Historical Collection | Historical rosters and draft classes (1987–2026) |
+| Historical Stadiums & Fields | Optional classic stadium branding, fields and endzones (in development) |
+
+Install the base mod first, then choose the roster collection you want to play.
 
 ## What's New
 
@@ -52,6 +62,21 @@ The initial release contains five downloads needed to set up the mod. The player
 | Updated `.xdelta` (only when needed) | Included only when the game ISO has changed |
 
 Returning players should retain their existing patched ISO and full texture pack. For roster-only updates, install the new memory card and matching portrait pack; there is no need to repatch the ISO or download the full texture pack again. Back up existing saves and textures before updating. If an updated xdelta is included, follow the release-specific patching instructions.
+
+### Historical Collection — 1987–2026
+
+Explore 40 years of NFL history with historical rosters and draft classes converted for PlayStation 2.
+
+| Download | Description |
+| --- | --- |
+| Historical rosters (1987–2026) | Choose a historical season to play |
+| Historical draft classes (1987–2026) | Import historical rookie classes during Franchise mode |
+
+Historical player portrait packs are not included. Historical stadium, field and endzone packs are in development and are not part of this collection.
+
+**Switching to historical rosters:** Back up your modern memory card and Portraits folder. Install the desired historical roster save on a separate compatible memory card, load it in-game and start a new Franchise. Import the desired historical draft class at the game's draft-class import prompt. Move the modern replacement `Portraits` folder outside the replacements directory to avoid mismatched custom portraits. The base patched ISO and general HD textures can remain installed; historical rosters do not require repatching the ISO. Modern schedule, playoff, team branding and other base-mod features may remain in effect.
+
+To return to the modern experience, restore your modern memory card and matching player portrait pack.
 
 <!-- Update asset filenames and links after uploading. If Delta Patcher is not redistributed, link to its official releases instead. -->
 
@@ -172,6 +197,10 @@ Report bugs through [GitHub Issues](https://github.com/sean19130/Madden-06/issue
 - **FI/FF Modders** — Information contributing towards database editing.
 - **PCSX2 team** — PlayStation 2 emulator and texture replacement support.
 - [Marco Calautti / Delta Patcher contributors](https://github.com/marco-calautti/DeltaPatcher) — patching utility.
+
+### Historical Collection credits
+
+- Rosters converted to PS2 using files from Footballidiot, Roger Jinx, Fang, NFLDraftBuzz, MaddenRatings, Flashback Football Community, Madden Modding Community.
 
 ## Disclaimer
 
