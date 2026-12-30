@@ -134,9 +134,9 @@ Back up your own saves before changing memory cards. Existing Franchise saves do
 
 ### 4. Install the HD texture pack and player portraits
 
-1. Extract the HD texture archive using 7-Zip or a compatible extractor, preserving its folder structure.
-2. Open PCSX2's data directory (Tools > Open Data Directory), or locate the configured textures directory.
-3. Place the replacement files under `textures/SLUS-21213/replacements/`. Avoid creating an extra nested `SLUS-21213` or `replacements` folder.
+1. Download [Texture Pack.7z](https://github.com/sean19130/Madden-06/releases/download/v1.0/Texture.Pack.7z) from the Essentials release and extract it using 7-Zip or a compatible extractor. If you use **Extract to Texture Pack**, open the resulting `Texture Pack` folder and locate the `SLUS-21213` folder inside.
+2. Open PCSX2's data directory (Tools > Open Data Directory), or locate your emulator's configured textures directory.
+3. Copy only the `SLUS-21213` folder into the emulator's `textures` folder. The final path must be `textures/SLUS-21213/replacements/`. Do not copy the outer `Texture Pack` folder or create a second nested `SLUS-21213` folder. If you previously extracted the older archive into `SLUS-21213/SLUS-21213/`, move the inner folder to the emulator's `textures` directory instead.
 4. Extract the separate player portrait pack. Place the supplied `Portraits` folder directly inside `textures/SLUS-21213/replacements/`, preserving its contents and folder structure. Do not put the archive itself into the replacements folder.
 5. In PCSX2, right-click Madden 27 (2006 Edition) and open **Properties > Graphics > Texture Replacement** (labels may vary by version).
 6. Enable **Load Textures**. Use a hardware renderer and disable texture dumping unless you are making your own pack.
